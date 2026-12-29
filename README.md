@@ -1,5 +1,5 @@
 # 💫 About Me:
-Tech passionate and Ai first developer. Intro and extra in everything except my computer though.
+Tech passionate and Ai first developer. Intro and extra in everything except my computer...
 
 
 ## 🌐 Socials:
