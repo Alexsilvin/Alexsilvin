@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+  <title id="t">About Alexsilvin</title>
+  <desc id="d">A terminal types three commands: whoami, cat about.txt and ls projects.</desc>
+
+  <!-- ANIMATIONS: a cover slides off each command one letter at a time, so it looks typed. One loop lasts 16 seconds. -->
+  <style>
+    .screen text { font-family: ui-monospace, "Cascadia Code", "Ubuntu Mono", Menlo, Consolas, monospace; font-size: 24px; }
+    .l0 { animation: type0 16s infinite }
+    @keyframes type0 { 0% { transform: translateX(0); animation-timing-function: linear } 2.50% { transform: translateX(0); animation-timing-function: steps(6) } 6.62%, 100% { transform: translateX(106px) } }
+    .c0 { animation: show0 16s steps(1) infinite }
+    @keyframes show0 { 0% { opacity: 0 } 0.63%, 100% { opacity: 1 } }
+    .o1 { animation: out1 16s steps(1) infinite }
+    @keyframes out1 { 0% { opacity: 0 } 8.81%, 100% { opacity: 1 } }
+    .l2 { animation: type2 16s infinite }
+    @keyframes type2 { 0% { transform: translateX(0); animation-timing-function: linear } 15.69% { transform: translateX(0); animation-timing-function: steps(13) } 24.63%, 100% { transform: translateX(207px) } }
+    .c2 { animation: show2 16s steps(1) infinite }
+    @keyframes show2 { 0% { opacity: 0 } 13.81%, 100% { opacity: 1 } }
+    .o3 { animation: out3 16s steps(1) infinite }
+    @keyframes out3 { 0% { opacity: 0 } 26.81%, 100% { opacity: 1 } }
+    .l4 { animation: type4 16s infinite }
+    @keyframes type4 { 0% { transform: translateX(0); animation-timing-function: linear } 33.69% { transform: translateX(0); animation-timing-function: steps(12) } 41.94%, 100% { transform: translateX(193px) } }
+    .c4 { animation: show4 16s steps(1) infinite }
+    @keyframes show4 { 0% { opacity: 0 } 31.81%, 100% { opacity: 1 } }
+    .o5 { animation: out5 16s steps(1) infinite }
+    @keyframes out5 { 0% { opacity: 0 } 44.12%, 100% { opacity: 1 } }
+    .last { animation: last 16s steps(1) infinite }
+    @keyframes last { 0% { opacity: 0 } 51.00%, 100% { opacity: 1 } }
+    .cursor { animation: cursor 1s steps(1) infinite; }
+    @keyframes cursor { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+
+  <rect width="1200" height="430" rx="18" fill="#0f1b40"/>
+  <path d="M0 58V18Q0 0 18 0H1182Q1200 0 1200 18V58Z" fill="#21397e"/>
+  <circle cx="34" cy="29" r="8" fill="#ff8f70"/><circle cx="60" cy="29" r="8" fill="#ffd166"/><circle cx="86" cy="29" r="8" fill="#6ff0ff"/>
+  <g class="screen">
+    <g class="c0"><text x="50" y="128" fill="#ff8f70" font-weight="700">$</text><text x="78.8" y="128" fill="#ffffff" textLength="86.4">whoami</text>
+      <g clip-path="url(#r0)"><rect class="l0" x="76" y="102" width="106" height="36" fill="#0f1b40" transform="translate(106 0)"/></g></g>
+    <clipPath id="r0"><rect x="76" y="102" width="106" height="36"/></clipPath>
+    <text class="o1" x="50" y="172" fill="#8fe9f5" xml:space="preserve">Alexsilvin, tech passionate and AI-first developer</text>
+    <g class="c2"><text x="50" y="216" fill="#ff8f70" font-weight="700">$</text><text x="78.8" y="216" fill="#ffffff" textLength="187.2">cat about.txt</text>
+      <g clip-path="url(#r2)"><rect class="l2" x="76" y="190" width="207" height="36" fill="#0f1b40" transform="translate(207 0)"/></g></g>
+    <clipPath id="r2"><rect x="76" y="190" width="207" height="36"/></clipPath>
+    <text class="o3" x="50" y="260" fill="#8fe9f5" xml:space="preserve">Intro and extra in everything except my computer...</text>
+    <g class="c4"><text x="50" y="304" fill="#ff8f70" font-weight="700">$</text><text x="78.8" y="304" fill="#ffffff" textLength="172.8">ls projects/</text>
+      <g clip-path="url(#r4)"><rect class="l4" x="76" y="278" width="193" height="36" fill="#0f1b40" transform="translate(193 0)"/></g></g>
+    <clipPath id="r4"><rect x="76" y="278" width="193" height="36"/></clipPath>
+    <text class="o5" x="50" y="348" fill="#8fe9f5" xml:space="preserve">PaperTrail   personal-productivity-system   smart-rent   movie-finder</text>
+    <g class="last"><text x="50" y="392" fill="#ff8f70" font-weight="700">$</text><rect class="cursor" x="79" y="372" width="13" height="25" fill="#ffffff"/></g>
+  </g>
+</svg>
